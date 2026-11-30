@@ -1,0 +1,5 @@
+nome = input("Digite o seu nome:")
+idade = int(input("Digite a sua idade:"))
+altura = float(input("Digite sua altura:"))
+print(f"{nome} tem {idade} anos de idade e {altura} de altura")
+print(type(nome), type(idade))

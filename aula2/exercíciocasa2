@@ -1,0 +1,13 @@
+total_apostilas = 47
+numero_de_turmas = 6
+#Cáuculos
+apostilas_por_turma = (total_apostilas//numero_de_turmas)
+sobra_apostilas = (total_apostilas%numero_de_turmas)
+#Potência Teste
+base = 4
+expoente = 2
+potencia_teste = (base**expoente)
+#Exibições
+print(apostilas_por_turma, sobra_apostilas)
+print(type(apostilas_por_turma), type(sobra_apostilas), type(potencia_teste))
+print(potencia_teste)

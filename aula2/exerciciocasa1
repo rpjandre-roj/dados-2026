@@ -1,0 +1,6 @@
+aluno = "Rodrigo"
+nota1 = 8
+nota2 = 10
+media_final = (nota1 + nota2)/2
+print(aluno, nota1, nota2, media_final)
+print(type(aluno), type(nota1), type(nota2), type(media_final))
